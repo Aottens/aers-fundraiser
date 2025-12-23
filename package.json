@@ -1,0 +1,33 @@
+{
+  "name": "aers-fundraiser",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev --host",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "lint": "eslint --ext .js,.ts,.vue .",
+    "lint:fix": "eslint --fix --ext .js,.ts,.vue ."
+  },
+  "dependencies": {
+    "@number-flow/vue": "^0.4.8",
+    "@nuxt/content": "^3.9.0",
+    "@nuxt/eslint": "1.12.1",
+    "@nuxt/hints": "1.0.0-alpha.4",
+    "@nuxt/image": "2.0.0",
+    "@tailwindcss/vite": "^4.1.18",
+    "@vueuse/nuxt": "14.1.0",
+    "better-sqlite3": "^12.5.0",
+    "eslint": "^9.39.2",
+    "motion-v": "^1.7.4",
+    "nuxt": "^4.2.2",
+    "nuxt-lucide-icons": "2.0.0",
+    "nuxt-studio": "1.0.0-alpha.4",
+    "tailwindcss": "^4.1.18",
+    "vue": "^3.5.26"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

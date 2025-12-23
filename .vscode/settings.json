@@ -1,0 +1,13 @@
+{
+  "eslint.useFlatConfig": true,
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "always"
+  },
+  "vue.autoInsert.dotValue": true,
+  "vue.format.template.enabled": false,
+  "vue.format.template.initialIndent": false,
+  "vue.format.style.enabled": false,
+  "vue.format.script.enabled": false,
+  "vue.format.enable": false
+}
